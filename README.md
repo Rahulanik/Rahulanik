@@ -1,16 +1,16 @@
-## Hi there 👋
+## Anik Kumar Banik | Supply Chain & Data Analyst
 
-<!--
-**Rahulanik/Rahulanik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Supply Chain Management · CSCA Certified  
+Transitioning into demand planning, replenishment analytics, 
+and data analyst roles in retail and FMCG.
 
-Here are some ideas to get you started:
+**Technical skills:** Python · SQL · A/B Testing · Time Series Analysis · Machine Learning ·Tableau · EXCEL
+**Domain:** Inventory management · Demand forecasting · Vendor management · OTIF · Data Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+| Project | Focus | Tools |
+|---------|-------|-------|
+| [Walmart Demand Forecasting](#) | Retail sales forecasting, holiday effects | Prophet, LightGBM |
+| [Hotel Cancellation Prediction](#) | Classification, revenue management | Random Forest, Scikit-learn |
+
+📍 England, Wales, Scotland, UK · Open to hybrid/remote roles in retail SCM and data
